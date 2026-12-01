@@ -4,9 +4,26 @@
     margin: 10px;
     padding: 5px;
     border-radius: 5px;
-    width:300px;
+    width:500px;
+    height: 50px;
+    text-align: center;
+    align-content: center;
+    margin:10px auto;
     
+    font-family: "Courier New", Arial;
     
+}
+
+.lasagna{
+    background-color: rgb(204, 74, 47)
+}
+
+.jalapeno{
+    background-color: rgb(1, 83, 1);
+}
+
+.strawberry{
+    background-color: rgb(231, 131, 148);
 }
 
 /*.list_items{
@@ -25,4 +42,6 @@
     margin:0 auto;
     text-align: center;
     border-radius: 12px;
+    font-family: "Courier New", Arial;
+
 }
